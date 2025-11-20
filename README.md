@@ -111,7 +111,7 @@ This run shows the model achieving the desired **triple‑metric win** over pass
 
 ## 📝 License
 
-MIT License — Free for use in research & engineering.
+Apache 2.0 — Free for use in research & engineering.
 
 ---
 
