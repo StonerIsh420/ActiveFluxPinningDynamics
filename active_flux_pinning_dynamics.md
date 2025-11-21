@@ -1,4 +1,4 @@
-# Active Flux Pinning Dynamics (AFPD) v2.0
+# Active Flux Pinning Dynamics (AFPD)
 ## A Unified Nonlinear Control Framework for Superconducting Suspension Systems
 
 ### Abstract
